@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>สราวุฒิ พรมโคตร (แซ็ก) | ประวัติส่วนตัวและผลงาน</title>
+  <meta name="description" content="ประวัติส่วนตัวและพอร์ตโฟลิโอของ สราวุฒิ พรมโคตร (แซ็ก) นักศึกษาวิทยาการคอมพิวเตอร์ ชั้นปีที่ 3 (RMUTT) | Full-Stack Web Developer & Content Creator" />
+
+  <!-- Google Fonts: Prompt & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Prompt', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              50: '#EFF6FF',
+              100: '#DBEAFE',
+              600: '#2563EB',
+              700: '#1D4ED8',
+              800: '#1E3A8A',
+              900: '#172554',
+            }
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -10px rgba(15, 23, 42, 0.06)',
+            'hover': '0 20px 40px -15px rgba(30, 58, 138, 0.14)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-white text-slate-900 selection:bg-navy-800 selection:text-white">
+
+  <!-- =========================================================
+       1. STICKY NAVIGATION BAR
+  ========================================================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Brand / Logo -->
+        <a href="#home" class="nav-scroll group flex items-center gap-2.5 focus:outline-none">
+          <span class="w-9 h-9 rounded-xl bg-navy-800 text-white font-semibold text-sm flex items-center justify-center tracking-wider shadow-sm group-hover:bg-navy-900 transition-colors">
+            SP
+          </span>
+          <div class="flex items-baseline gap-1.5">
+            <span class="text-lg font-bold tracking-tight text-slate-900">SARAWUT<span class="text-navy-800">.P</span></span>
+            <span class="hidden sm:inline-block text-[11px] font-medium text-navy-800 bg-navy-50 border border-navy-100 px-2 py-0.5 rounded-full">
+              SACK
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8" aria-label="เมนูหลัก">
+          <a href="#home" data-section="home" class="nav-scroll nav-link text-sm font-semibold text-navy-800 transition-colors hover:text-navy-800 relative py-1">
+            หน้าแรก
+          </a>
+          <a href="#about" data-section="about" class="nav-scroll nav-link text-sm font-medium text-slate-600 transition-colors hover:text-navy-800 relative py-1">
+            เกี่ยวกับฉัน
+          </a>
+          <a href="#portfolio" data-section="portfolio" class="nav-scroll nav-link text-sm font-medium text-slate-600 transition-colors hover:text-navy-800 relative py-1">
+            ผลงาน
+          </a>
+          <a href="contact.html" class="text-sm font-medium text-slate-600 transition-colors hover:text-navy-800 relative py-1">
+            ติดต่อ
+          </a>
+          <a href="contact.html" class="inline-flex items-center gap-2 text-sm font-medium bg-navy-800 text-white px-4 py-2.5 rounded-xl hover:bg-navy-900 transition-all shadow-sm hover:shadow">
+            <span>ร่วมงานกัน</span>
+            <i class="fa-solid fa-arrow-right -rotate-45 text-xs"></i>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slate-700 hover:text-navy-800 hover:bg-slate-100 focus:outline-none transition-colors"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="เปิด-ปิดเมนูนำทาง"
+        >
+          <i id="menu-icon-open" class="fa-solid fa-bars text-lg"></i>
+          <i id="menu-icon-close" class="fa-solid fa-xmark text-lg hidden"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 pt-2 pb-6 space-y-2 shadow-lg">
+      <a href="#home" class="nav-scroll mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-navy-800 bg-navy-50/70">
+        หน้าแรก
+      </a>
+      <a href="#about" class="nav-scroll mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-800 transition-colors">
+        เกี่ยวกับฉัน
+      </a>
+      <a href="#portfolio" class="nav-scroll mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-800 transition-colors">
+        ผลงาน
+      </a>
+      <a href="contact.html" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-800 transition-colors">
+        ติดต่อ
+      </a>
+      <div class="pt-2">
+        <a href="contact.html" class="w-full inline-flex items-center justify-center gap-2 bg-navy-800 text-white font-medium px-5 py-3 rounded-xl hover:bg-navy-900 transition-colors">
+          <span>ติดต่องาน / สหกิจศึกษา</span>
+          <i class="fa-solid fa-paper-plane text-xs"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         2. HERO SECTION
+    ========================================================== -->
+    <section id="home" class="relative overflow-hidden pt-14 pb-24 lg:pt-24 lg:pb-32">
+      <!-- Subtle Decorative Background -->
+      <div class="absolute inset-0 bg-minimal-grid opacity-40 pointer-events-none"></div>
+      <div class="absolute top-0 right-0 -z-10 w-96 h-96 bg-navy-50 rounded-full blur-3xl opacity-70 pointer-events-none"></div>
+
+      <div class="relative max-w-6xl mx-auto px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Left Column: Greeting & CTA -->
+          <div class="lg:col-span-7 order-2 lg:order-1 text-center lg:text-left">
+            <!-- Availability Badge -->
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-100 border border-slate-200/80 text-slate-700 text-xs sm:text-sm font-medium mb-6">
+              <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-navy-600 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-navy-800"></span>
+              </span>
+              <span>พร้อมเปิดรับโอกาสฝึกงานสหกิจศึกษา (Co-op Internship)</span>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-900 leading-[1.25] mb-6">
+              สวัสดีครับ ผมชื่อ <br class="hidden sm:inline" />
+              <span class="text-navy-800">สราวุฒิ พรมโคตร</span>
+              <span class="inline-block font-semibold text-slate-700">(แซ็ก)</span>
+            </h1>
+
+            <!-- Subtitle / Role Statement -->
+            <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-9 font-normal">
+              นักศึกษาวิทยาการคอมพิวเตอร์ ชั้นปีที่ 3 (RMUTT) <span class="text-navy-800 font-semibold">|</span> Full-Stack Web Developer &amp; Content Creator ที่สนใจการพัฒนาเว็บแอปพลิเคชันและเทคโนโลยี AI
+            </p>
+
+            <!-- Call-to-Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a
+                href="#portfolio"
+                class="nav-scroll w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-navy-800 text-white font-medium text-base hover:bg-navy-900 transition-all duration-200 shadow-soft hover:shadow-hover hover:-translate-y-0.5"
+              >
+                <span>ดูผลงานของฉัน</span>
+                <i class="fa-solid fa-arrow-right rotate-45 text-sm"></i>
+              </a>
+              <a
+                href="contact.html"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-white text-slate-800 font-medium text-base border border-slate-300 hover:border-navy-800 hover:text-navy-800 hover:bg-navy-50/40 transition-all duration-200"
+              >
+                <i class="fa-solid fa-envelope text-sm"></i>
+                <span>ติดต่องาน</span>
+              </a>
+            </div>
+
+            <!-- Quick Social & Credential Strip -->
+            <div class="mt-10 pt-8 border-t border-slate-200/80 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-sm text-slate-500">
+              <a href="https://github.com/Sarawut-09" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-navy-800 transition-colors">
+                <i class="fa-brands fa-github text-lg text-slate-800"></i>
+                <span>github.com/Sarawut-09</span>
+              </a>
+              <span class="hidden sm:inline text-slate-300">•</span>
+              <a href="https://www.tiktok.com/@sackkxm_" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-navy-800 transition-colors">
+                <i class="fa-brands fa-tiktok text-base text-slate-800"></i>
+                <span>@sackkxm_</span>
+              </a>
+              <span class="hidden sm:inline text-slate-300">•</span>
+              <span class="inline-flex items-center gap-1.5 text-slate-600">
+                <i class="fa-solid fa-graduation-cap text-sm text-navy-800"></i>
+                <span>CS RMUTT</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Column: Minimalist Profile Frame -->
+          <div class="lg:col-span-5 order-1 lg:order-2 flex justify-center">
+            <div class="relative group">
+              <div class="absolute -inset-2.5 rounded-[2.25rem] bg-gradient-to-tr from-navy-800/15 via-navy-100/50 to-transparent blur-sm transition-all duration-500 group-hover:scale-105"></div>
+
+              <div class="relative w-64 h-80 sm:w-72 sm:h-96 rounded-[2rem] bg-white border-2 border-slate-200/90 shadow-soft overflow-hidden flex items-center justify-center">
+                <img
+                  id="profile-image"
+                  src="profile.jpg"
+                  alt="สราวุฒิ พรมโคตร (แซ็ก)"
+                  class="w-full h-full object-cover object-[center_65%]"
+                />
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ABOUT ME & SKILLS SECTION
+    ========================================================== -->
+    <section id="about" class="py-24 bg-slate-50/70 border-y border-slate-200/70">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl mb-14">
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-navy-800 mb-2">
+            ABOUT ME
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+            เกี่ยวกับฉันและทักษะความสามารถ
+          </h2>
+          <div class="w-12 h-1 bg-navy-800 rounded-full mt-4"></div>
+        </div>
+
+        <!-- Bio + Key Highlights -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-16 items-start">
+          <div class="lg:col-span-7 bg-white p-8 sm:p-9 rounded-3xl border border-slate-200/80 shadow-soft space-y-5">
+            <h3 class="text-xl font-semibold text-slate-900 flex items-center gap-2.5">
+              <i class="fa-solid fa-user-check text-navy-800"></i>
+              <span>นักพัฒนาซอฟต์แวร์ที่หลงใหลการลงมือทำจริงและการสื่อสาร</span>
+            </h3>
+            <p class="text-slate-600 leading-relaxed">
+              ผมเป็นนักศึกษาชั้นปีที่ 3 <strong class="font-semibold text-slate-800">สาขาวิชาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี (RMUTT)</strong> ที่หลงใหลในการพัฒนาซอฟต์แวร์และแอปพลิเคชันเพื่อแก้ปัญหาในชีวิตจริง ควบคู่ไปกับการทำงานพาร์ทไทม์และการเป็นครีเอเตอร์สายรีวิวบน TikTok ช่อง <a href="https://www.tiktok.com/@sackkxm_" target="_blank" rel="noopener noreferrer" class="text-navy-800 font-medium underline underline-offset-4 hover:text-navy-900">@sackkxm_</a>
+            </p>
+            <p class="text-slate-600 leading-relaxed">
+              ประสบการณ์จากการทำโปรเจกต์ทั้งด้าน Web Application, Computer Vision/AI และงานคอนเทนต์ ทำให้ผมมีวินัยในการบริหารเวลา มีความรับผิดชอบสูง เรียนรู้เทคโนโลยีใหม่ได้ไว และสามารถทำงานร่วมกับทีมได้อย่างราบรื่น ปัจจุบันกำลังมองหาโอกาส<strong class="font-semibold text-navy-800">ฝึกงานสหกิจศึกษา (Co-operative Education)</strong> ในตำแหน่ง <strong class="font-semibold text-slate-800">Full-Stack Developer</strong> หรือ <strong class="font-semibold text-slate-800">Web Developer</strong> ครับ
+            </p>
+
+            <!-- Soft Skills Pills -->
+            <div class="pt-3 flex flex-wrap gap-2">
+              <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-slate-100 text-slate-700 px-3.5 py-1.5 rounded-full">
+                <i class="fa-solid fa-circle-check text-navy-800"></i> ความรับผิดชอบสูง
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-slate-100 text-slate-700 px-3.5 py-1.5 rounded-full">
+                <i class="fa-solid fa-bolt text-navy-800"></i> เรียนรู้ไว (Fast Learner)
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-slate-100 text-slate-700 px-3.5 py-1.5 rounded-full">
+                <i class="fa-solid fa-users text-navy-800"></i> ทำงานเป็นทีมได้ดี
+              </span>
+              <span class="inline-flex items-center gap-1.5 text-xs font-medium bg-slate-100 text-slate-700 px-3.5 py-1.5 rounded-full">
+                <i class="fa-solid fa-wand-magic-sparkles text-navy-800"></i> การสื่อสารและเล่าเรื่อง
+              </span>
+            </div>
+          </div>
+
+          <!-- Quick Facts Cards -->
+          <div class="lg:col-span-5 grid grid-cols-1 gap-4">
+            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-soft flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-graduation-cap text-base"></i>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">การศึกษา</p>
+                <h4 class="text-base font-semibold text-slate-900 mt-0.5">วิทยาการคอมพิวเตอร์ ชั้นปีที่ 3</h4>
+                <p class="text-sm text-slate-600 mt-0.5">มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี (RMUTT)</p>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-soft flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-briefcase text-base"></i>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">เป้าหมายสหกิจศึกษา</p>
+                <h4 class="text-base font-semibold text-slate-900 mt-0.5">Full-Stack / Web Developer</h4>
+                <p class="text-sm text-slate-600 mt-0.5">พร้อมเรียนรู้และมีส่วนร่วมในการพัฒนาระบบใช้งานจริง</p>
+              </div>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-soft flex items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-800 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-video text-base"></i>
+              </div>
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">งานสร้างสรรค์ควบคู่การเรียน</p>
+                <h4 class="text-base font-semibold text-slate-900 mt-0.5">TikTok Creator (@sackkxm_)</h4>
+                <p class="text-sm text-slate-600 mt-0.5">วางสคริปต์ ถ่ายทำ ตัดต่อ และทำงานพาร์ทไทม์ด้วยตนเอง</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Technical Skills Grid -->
+        <div>
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-2">
+            <div>
+              <h3 class="text-xl font-bold text-slate-900">ทักษะและความเชี่ยวชาญ (Technical Skills)</h3>
+              <p class="text-sm text-slate-500 mt-1">เทคโนโลยีและเครื่องมือที่ใช้ในการพัฒนาโปรเจกต์และการสร้างสรรค์ผลงาน</p>
+            </div>
+          </div>
+
+          <div id="skills-container" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Category 1: Frontend & Mobile -->
+            <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-soft hover:border-navy-800/30 transition-colors">
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-navy-800 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-layer-group text-base"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-slate-900">Frontend &amp; Mobile</h4>
+                    <p class="text-xs text-slate-500">UI Development &amp; Responsive Design</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-brands fa-html5 text-navy-800"></i> HTML5 / CSS3 / Tailwind CSS</span>
+                    <span class="text-navy-800 font-semibold">90%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="90%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-brands fa-js text-navy-800"></i> JavaScript / TypeScript</span>
+                    <span class="text-navy-800 font-semibold">82%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="82%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-solid fa-mobile-screen-button text-navy-800"></i> Flutter (Cross-Platform Mobile)</span>
+                    <span class="text-navy-800 font-semibold">75%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="75%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5">
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">HTML5</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">CSS3</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">JavaScript</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">TypeScript</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Tailwind CSS</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Flutter</span>
+              </div>
+            </div>
+
+            <!-- Category 2: Backend & Database -->
+            <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-soft hover:border-navy-800/30 transition-colors">
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-navy-800 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-database text-base"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-slate-900">Backend &amp; Database</h4>
+                    <p class="text-xs text-slate-500">Server-Side Logic &amp; Data Modeling</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-brands fa-php text-navy-800"></i> PHP / Python Backend</span>
+                    <span class="text-navy-800 font-semibold">85%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="85%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-solid fa-server text-navy-800"></i> SQL / MySQL / Oracle Database</span>
+                    <span class="text-navy-800 font-semibold">84%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="84%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-solid fa-bolt text-navy-800"></i> Supabase (BaaS &amp; Cloud Storage)</span>
+                    <span class="text-navy-800 font-semibold">80%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="80%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5">
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">PHP</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Python</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">SQL</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">MySQL</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Oracle Database</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Supabase</span>
+              </div>
+            </div>
+
+            <!-- Category 3: AI & Computer Vision -->
+            <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-soft hover:border-navy-800/30 transition-colors">
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-navy-800 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-eye text-base"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-slate-900">AI &amp; Computer Vision</h4>
+                    <p class="text-xs text-slate-500">Real-Time Detection &amp; Machine Learning</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-solid fa-eye text-navy-800"></i> OpenCV (Image &amp; Video Processing)</span>
+                    <span class="text-navy-800 font-semibold">82%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="82%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-solid fa-hand-sparkles text-navy-800"></i> MediaPipe (Hand &amp; Pose Tracking)</span>
+                    <span class="text-navy-800 font-semibold">80%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="80%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-solid fa-brain text-navy-800"></i> Machine Learning (Python / AWS SageMaker)</span>
+                    <span class="text-navy-800 font-semibold">76%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="76%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5">
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">OpenCV</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">MediaPipe</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Machine Learning</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Python</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Google Colab</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">AWS SageMaker</span>
+              </div>
+            </div>
+
+            <!-- Category 4: Tools & Design -->
+            <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-soft hover:border-navy-800/30 transition-colors">
+              <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-navy-800 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-wrench text-base"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-slate-900">Tools &amp; Design</h4>
+                    <p class="text-xs text-slate-500">Workflow, DevOps, UI/UX &amp; Video Editing</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-brands fa-git-alt text-navy-800"></i> Git / GitHub / VS Code / Cursor</span>
+                    <span class="text-navy-800 font-semibold">88%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="88%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-brands fa-figma text-navy-800"></i> Figma &amp; Docker</span>
+                    <span class="text-navy-800 font-semibold">78%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="78%"></div>
+                  </div>
+                </div>
+
+                <div>
+                  <div class="flex justify-between text-xs font-medium mb-1.5">
+                    <span class="text-slate-700 flex items-center gap-1.5"><i class="fa-solid fa-film text-navy-800"></i> CapCut &amp; Short-Form Content Production</span>
+                    <span class="text-navy-800 font-semibold">92%</span>
+                  </div>
+                  <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                    <div class="skill-bar-fill h-full bg-navy-800 rounded-full" data-width="92%"></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5">
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Git / GitHub</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Docker</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Figma</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">VS Code</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">Cursor</span>
+                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-slate-700">CapCut</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PORTFOLIO / WORKS SECTION
+    ========================================================== -->
+    <section id="portfolio" class="py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-6 lg:px-8">
+
+        <!-- Header & Category Filter Controls -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="inline-block text-xs font-semibold tracking-widest uppercase text-navy-800 mb-2">
+              SELECTED WORKS
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+              ผลงานและโปรเจกต์ที่ผ่านมา
+            </h2>
+            <div class="w-12 h-1 bg-navy-800 rounded-full mt-4"></div>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="หมวดหมู่ผลงาน">
+            <button
+              type="button"
+              data-filter="all"
+              class="filter-btn active px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 bg-navy-800 text-white shadow-sm"
+            >
+              ทั้งหมด <span class="ml-1 text-xs opacity-80">(6)</span>
+            </button>
+            <button
+              type="button"
+              data-filter="webapp"
+              class="filter-btn px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 bg-slate-100 text-slate-600 hover:bg-slate-200/70 hover:text-navy-800"
+            >
+              Web App <span class="ml-1 text-xs opacity-75">(3)</span>
+            </button>
+            <button
+              type="button"
+              data-filter="ai"
+              class="filter-btn px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 bg-slate-100 text-slate-600 hover:bg-slate-200/70 hover:text-navy-800"
+            >
+              AI &amp; Vision <span class="ml-1 text-xs opacity-75">(1)</span>
+            </button>
+            <button
+              type="button"
+              data-filter="design-content"
+              class="filter-btn px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-200 bg-slate-100 text-slate-600 hover:bg-slate-200/70 hover:text-navy-800"
+            >
+              Design &amp; Content <span class="ml-1 text-xs opacity-75">(2)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+          <!-- Project 1: FoundIt -->
+          <article
+            data-category="webapp"
+            class="portfolio-card group bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-soft hover:shadow-hover hover:-translate-y-1.5 hover:border-navy-800/40 flex flex-col"
+          >
+            <div class="relative h-52 bg-gradient-to-br from-slate-50 via-navy-50/60 to-slate-100 border-b border-slate-100 overflow-hidden flex items-center justify-center p-6">
+              <span class="absolute top-4 left-4 text-[11px] font-semibold px-3 py-1 rounded-full bg-white/95 text-navy-800 border border-navy-100 shadow-sm">
+                Web App
+              </span>
+              <span class="absolute top-4 right-4 inline-flex items-center gap-1.5 text-[11px] font-medium px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Online
+              </span>
+
+              <div class="w-48 bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 transition-transform duration-500 group-hover:scale-105">
+                <div class="flex items-center gap-1.5 mb-3">
+                  <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+                  <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+                  <span class="w-2 h-2 rounded-full bg-navy-800"></span>
+                  <span class="ml-auto text-[10px] font-semibold text-navy-800">FoundIt</span>
+                </div>
+                <div class="flex items-center gap-2.5 bg-navy-50/70 rounded-xl p-2.5 mb-2">
+                  <div class="w-8 h-8 rounded-lg bg-navy-800 text-white flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-magnifying-glass text-sm"></i>
+                  </div>
+                  <div class="space-y-1 w-full">
+                    <div class="h-2 w-20 bg-navy-800/80 rounded"></div>
+                    <div class="h-1.5 w-14 bg-slate-300 rounded"></div>
+                  </div>
+                </div>
+                <div class="h-1.5 w-full bg-slate-100 rounded"></div>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col">
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-navy-800 transition-colors leading-snug">
+                FoundIt - เว็บแอปพลิเคชันแจ้งของหายและตามหาของ
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mt-3 flex-1">
+                พัฒนาเว็บแอปพลิเคชัน Full-Stack สำหรับประกาศตามหาและแจ้งพบสิ่งของสูญหาย พร้อมระบบจัดการฐานข้อมูลและอัปโหลดรูปภาพออนไลน์
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mt-5">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">HTML/CSS</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">JavaScript</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">PHP</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-navy-50 text-navy-800">InfinityFree</span>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                <a
+                  href="https://foundit-online.infinityfreeapp.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-800 hover:text-navy-900 group/link"
+                >
+                  <span>ดูผลงานจริง</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-xs transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5"></i>
+                </a>
+                <span class="text-xs text-slate-400">infinityfreeapp.com</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Work Calculator -->
+          <article
+            data-category="webapp"
+            class="portfolio-card group bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-soft hover:shadow-hover hover:-translate-y-1.5 hover:border-navy-800/40 flex flex-col"
+          >
+            <div class="relative h-52 bg-gradient-to-br from-slate-50 via-navy-50/60 to-slate-100 border-b border-slate-100 overflow-hidden flex items-center justify-center p-6">
+              <span class="absolute top-4 left-4 text-[11px] font-semibold px-3 py-1 rounded-full bg-white/95 text-navy-800 border border-navy-100 shadow-sm">
+                Web App
+              </span>
+              <span class="absolute top-4 right-4 inline-flex items-center gap-1.5 text-[11px] font-medium px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Online
+              </span>
+
+              <div class="w-48 bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 transition-transform duration-500 group-hover:scale-105">
+                <div class="flex items-center justify-between mb-3">
+                  <div class="w-8 h-8 rounded-xl bg-navy-800 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-calculator text-sm"></i>
+                  </div>
+                  <span class="text-xs font-bold text-navy-800">฿ / ชม.</span>
+                </div>
+                <div class="bg-navy-50/70 rounded-xl p-2.5 flex items-center justify-between">
+                  <span class="text-[10px] font-medium text-slate-600">รายได้รวม</span>
+                  <span class="text-xs font-bold text-navy-800">฿12,450</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col">
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-navy-800 transition-colors leading-snug">
+                Work Calculator - เว็บคำนวณรายได้พนักงานพาร์ทไทม์
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mt-3 flex-1">
+                พัฒนาเว็บแอปพลิเคชันสำหรับบันทึกเวลาทำงานและคำนวณรายได้ของพนักงานพาร์ทไทม์ พร้อมระบบเข้าสู่ระบบและสรุปยอดรายได้แบบอัตโนมัติ
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mt-5">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-navy-50 text-navy-800">Web App</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">JavaScript</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Authentication</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Vercel</span>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                <a
+                  href="https://work-calculator-khaki.vercel.app/login"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-800 hover:text-navy-900 group/link"
+                >
+                  <span>ดูผลงานจริง</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-xs transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5"></i>
+                </a>
+                <a
+                  href="https://github.com/Sarawut-09/workcalculator"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-navy-800 transition-colors"
+                >
+                  <i class="fa-brands fa-github text-base"></i>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: AI Recycle Waste Sorting -->
+          <article
+            data-category="ai"
+            class="portfolio-card group bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-soft hover:shadow-hover hover:-translate-y-1.5 hover:border-navy-800/40 flex flex-col"
+          >
+            <div class="relative h-52 bg-gradient-to-br from-slate-50 via-slate-100 to-navy-50/70 border-b border-slate-100 overflow-hidden flex items-center justify-center p-6">
+              <span class="absolute top-4 left-4 text-[11px] font-semibold px-3 py-1 rounded-full bg-white/95 text-navy-800 border border-navy-100 shadow-sm">
+                AI &amp; Computer Vision
+              </span>
+
+              <div class="w-48 bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 transition-transform duration-500 group-hover:scale-105">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-[10px] font-semibold text-slate-400">REAL-TIME CAM</span>
+                  <span class="text-[10px] font-bold text-navy-800">98.4%</span>
+                </div>
+                <div class="h-20 rounded-xl border-2 border-dashed border-navy-800/50 bg-navy-50/40 flex flex-col items-center justify-center">
+                  <i class="fa-solid fa-recycle text-2xl text-navy-800 mb-1"></i>
+                  <span class="text-[10px] font-medium text-slate-600">Plastic Bottle</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col">
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-navy-800 transition-colors leading-snug">
+                ระบบคัดแยกขยะรีไซเคิลอัตโนมัติด้วย AI
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mt-3 flex-1">
+                โปรเจกต์ตรวจจับและจำแนกประเภทขยะรีไซเคิลแบบเรียลไทม์ผ่านกล้อง เทรนโมเดล AI บน Google Colab โดยใช้เทคนิค Computer Vision และ Machine Learning
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mt-5">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-navy-50 text-navy-800">Python</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">OpenCV</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Machine Learning</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Google Colab</span>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                <a
+                  href="https://github.com/Sarawut-09/smart-recycling-bin"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-800 hover:text-navy-900 group/link"
+                >
+                  <i class="fa-brands fa-github text-base"></i>
+                  <span>ดูโค้ดบน GitHub</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-xs transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5"></i>
+                </a>
+                <span class="text-xs text-slate-400">Object Detection</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Personnel Evaluation System -->
+          <article
+            data-category="webapp"
+            class="portfolio-card group bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-soft hover:shadow-hover hover:-translate-y-1.5 hover:border-navy-800/40 flex flex-col"
+          >
+            <div class="relative h-52 bg-gradient-to-br from-slate-50 via-navy-50/50 to-slate-100 border-b border-slate-100 overflow-hidden flex items-center justify-center p-6">
+              <span class="absolute top-4 left-4 text-[11px] font-semibold px-3 py-1 rounded-full bg-white/95 text-navy-800 border border-navy-100 shadow-sm">
+                Web App
+              </span>
+              <span class="absolute top-4 right-4 inline-flex items-center gap-1.5 text-[11px] font-medium px-2.5 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200">
+                <span class="w-1.5 h-1.5 rounded-full bg-amber-500"></span> In Progress
+              </span>
+
+              <div class="w-48 bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 transition-transform duration-500 group-hover:scale-105">
+                <div class="flex items-center gap-2 mb-3">
+                  <div class="w-7 h-7 rounded-lg bg-navy-800 text-white flex items-center justify-center">
+                    <i class="fa-solid fa-clipboard-check text-sm"></i>
+                  </div>
+                  <div>
+                    <div class="h-2 w-20 bg-slate-800 rounded"></div>
+                    <div class="h-1.5 w-12 bg-slate-300 rounded mt-1"></div>
+                  </div>
+                </div>
+                <div class="space-y-2">
+                  <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                    <div class="bg-navy-800 h-full w-4/5 rounded-full"></div>
+                  </div>
+                  <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                    <div class="bg-navy-600 h-full w-3/5 rounded-full"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col">
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-navy-800 transition-colors leading-snug">
+                ระบบประเมินบุคลากรและพิจารณาเลื่อนขั้นเงินเดือน
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mt-3 flex-1">
+                โปรเจกต์ทีมที่ได้รับมอบหมายจากหัวหน้าภาควิชา เพื่อพัฒนาระบบจัดการการประเมินผลการปฏิบัติงานของบุคลากรภายในมหาวิทยาลัย (อยู่ระหว่างการพัฒนา)
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mt-5">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-navy-50 text-navy-800">Full-Stack</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Web Development</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Database</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Team Project</span>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                <span class="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500">
+                  <i class="fa-solid fa-lock text-xs text-navy-800"></i>
+                  <span>ข้อมูลราชการ (ระบบภายใน)</span>
+                </span>
+                <span class="text-xs text-slate-400">University System</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Flood Map UX/UI & DB -->
+          <article
+            data-category="design-content"
+            class="portfolio-card group bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-soft hover:shadow-hover hover:-translate-y-1.5 hover:border-navy-800/40 flex flex-col"
+          >
+            <div class="relative h-52 bg-gradient-to-br from-slate-50 via-slate-100 to-navy-50/60 border-b border-slate-100 overflow-hidden flex items-center justify-center p-6">
+              <span class="absolute top-4 left-4 text-[11px] font-semibold px-3 py-1 rounded-full bg-white/95 text-navy-800 border border-navy-100 shadow-sm">
+                UI/UX &amp; System Design
+              </span>
+
+              <div class="w-40 bg-white rounded-2xl border border-slate-200/90 shadow-sm p-3.5 transition-transform duration-500 group-hover:scale-105">
+                <div class="h-24 rounded-xl bg-navy-50 relative overflow-hidden flex items-center justify-center">
+                  <i class="fa-solid fa-location-dot text-2xl text-navy-800 z-10"></i>
+                  <div class="absolute inset-x-0 bottom-0 h-8 bg-navy-800/10"></div>
+                </div>
+                <div class="mt-2.5 flex items-center justify-between">
+                  <span class="text-[10px] font-semibold text-slate-700">Flood Safe Route</span>
+                  <span class="w-2 h-2 rounded-full bg-navy-800"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col">
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-navy-800 transition-colors leading-snug">
+                Flood Map - ออกแบบ UX/UI และฐานข้อมูลแอปนำทางเลี่ยงน้ำท่วม
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mt-3 flex-1">
+                ออกแบบหน้าจอแอปพลิเคชันมือถือต้นแบบ (Prototype) วิเคราะห์ระบบ และออกแบบโครงสร้างฐานข้อมูลสำหรับการรายงานจุดน้ำท่วมแบบเรียลไทม์
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mt-5">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-navy-50 text-navy-800">Figma</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">UI/UX Design</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">System Analysis</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">MySQL</span>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                <a
+                  href="https://www.figma.com/design/uIqmpUs31KrWJGwTmmuE6V/Flood-Map?node-id=0-1&t=nloIDzEYtH9LMErE-1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-800 hover:text-navy-900 group/link"
+                >
+                  <i class="fa-brands fa-figma text-sm"></i>
+                  <span>ดูผลงานจริง (Figma)</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-xs transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5"></i>
+                </a>
+                <span class="text-xs text-slate-400">UX/UI</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: TikTok Content Creator @sackkxm_ -->
+          <article
+            data-category="design-content"
+            class="portfolio-card group bg-white rounded-3xl border border-slate-200/90 overflow-hidden shadow-soft hover:shadow-hover hover:-translate-y-1.5 hover:border-navy-800/40 flex flex-col"
+          >
+            <div class="relative h-52 bg-gradient-to-br from-slate-50 via-slate-100 to-navy-50/70 border-b border-slate-100 overflow-hidden flex items-center justify-center p-6">
+              <span class="absolute top-4 left-4 text-[11px] font-semibold px-3 py-1 rounded-full bg-white/95 text-navy-800 border border-navy-100 shadow-sm">
+                Content &amp; Media
+              </span>
+
+              <div class="w-44 bg-white rounded-2xl border border-slate-200/90 shadow-sm p-4 transition-transform duration-500 group-hover:scale-105 text-center">
+                <div class="w-10 h-10 mx-auto rounded-full bg-navy-800 text-white flex items-center justify-center mb-2">
+                  <i class="fa-brands fa-tiktok text-base"></i>
+                </div>
+                <p class="text-xs font-bold text-slate-900">@sackkxm_</p>
+                <p class="text-[10px] text-slate-500 mt-0.5">Skincare • Clinic • Lifestyle</p>
+              </div>
+            </div>
+
+            <div class="p-6 sm:p-7 flex-1 flex flex-col">
+              <h3 class="text-lg font-bold text-slate-900 group-hover:text-navy-800 transition-colors leading-snug">
+                Content Creator &amp; Reviewer ช่อง @sackkxm_
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed mt-3 flex-1">
+                ผลิตคอนเทนต์วิดีโอสั้นรีวิวสกินแคร์ คลินิกความงาม และสินค้าไลฟ์สไตล์บน TikTok วางสคริปต์ ถ่ายทำ และตัดต่อเองทั้งหมด
+              </p>
+
+              <div class="flex flex-wrap gap-1.5 mt-5">
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-navy-50 text-navy-800">TikTok</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Content Creation</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">CapCut</span>
+                <span class="text-xs font-medium px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Storytelling</span>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                <a
+                  href="https://www.tiktok.com/@sackkxm_"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-navy-800 hover:text-navy-900 group/link"
+                >
+                  <i class="fa-brands fa-tiktok text-sm"></i>
+                  <span>ชมช่อง @sackkxm_</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square text-xs transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5"></i>
+                </a>
+                <span class="text-xs text-slate-400">Creator</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. CONTACT CALL-TO-ACTION BANNER (ลิงก์ไปหน้า contact.html)
+    ========================================================== -->
+    <section class="py-20 bg-slate-50/80 border-t border-slate-200/80">
+      <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center">
+        <div class="bg-white p-10 sm:p-12 rounded-3xl border border-slate-200/90 shadow-soft">
+          <span class="inline-block text-xs font-semibold tracking-widest uppercase text-navy-800 mb-2">
+            GET IN TOUCH
+          </span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight mb-4">
+            สนใจร่วมงาน หรือสอบถามข้อมูลเพิ่มเติม?
+          </h2>
+          <p class="text-slate-600 max-w-xl mx-auto leading-relaxed mb-8">
+            สามารถส่งข้อความถึงผมได้โดยตรงผ่านหน้าฟอร์มติดต่อ ไม่ว่าจะเป็นโอกาสฝึกงานสหกิจศึกษา โปรเจกต์พัฒนาเว็บ หรือติดต่องานรีวิวครับ
+          </p>
+          <a
+            href="contact.html"
+            class="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-navy-800 text-white font-medium text-base hover:bg-navy-900 transition-all shadow-soft hover:shadow-hover hover:-translate-y-0.5"
+          >
+            <i class="fa-solid fa-paper-plane text-sm"></i>
+            <span>ไปยังหน้าฟอร์มติดต่อ</span>
+          </a>
+
+          <!-- Quick Contact Strip -->
+          <div class="mt-8 pt-7 border-t border-slate-100 flex flex-wrap items-center justify-center gap-6 text-sm text-slate-600">
+            <a href="https://github.com/Sarawut-09" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-navy-800 transition-colors">
+              <i class="fa-brands fa-github text-base text-slate-800"></i>
+              <span>github.com/Sarawut-09</span>
+            </a>
+            <span class="hidden sm:inline text-slate-300">•</span>
+            <a href="https://www.tiktok.com/@sackkxm_" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 hover:text-navy-800 transition-colors">
+              <i class="fa-brands fa-tiktok text-sm text-slate-800"></i>
+              <span>@sackkxm_</span>
+            </a>
+            <span class="hidden sm:inline text-slate-300">•</span>
+            <span class="inline-flex items-center gap-2">
+              <i class="fa-solid fa-location-dot text-sm text-navy-800"></i>
+              <span>มทร.ธัญบุรี (RMUTT) จ.ปทุมธานี</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       6. MINIMALIST FOOTER
+  ========================================================== -->
+  <footer class="bg-white border-t border-slate-200/80 py-10">
+    <div class="max-w-6xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="text-center sm:text-left">
+        <a href="#home" class="nav-scroll text-base font-bold tracking-tight text-slate-900">
+          SARAWUT<span class="text-navy-800">.P</span>
+          <span class="text-xs font-normal text-slate-500 ml-1.5">| SARAWUT PROMKHOT</span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-4">
+        <a
+          href="https://github.com/Sarawut-09"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          class="w-10 h-10 rounded-xl border border-slate-200 text-slate-600 hover:text-navy-800 hover:border-navy-800 flex items-center justify-center transition-colors"
+        >
+          <i class="fa-brands fa-github text-lg"></i>
+        </a>
+        <a
+          href="https://www.tiktok.com/@sackkxm_"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="TikTok"
+          class="w-10 h-10 rounded-xl border border-slate-200 text-slate-600 hover:text-navy-800 hover:border-navy-800 flex items-center justify-center transition-colors"
+        >
+          <i class="fa-brands fa-tiktok text-base"></i>
+        </a>
+        <a
+          href="#home"
+          aria-label="กลับขึ้นด้านบน"
+          class="nav-scroll w-10 h-10 rounded-xl bg-navy-50 text-navy-800 hover:bg-navy-800 hover:text-white flex items-center justify-center transition-colors"
+        >
+          <i class="fa-solid fa-arrow-up text-sm"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
