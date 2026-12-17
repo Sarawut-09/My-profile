@@ -231,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
-      // ส่งข้อมูลจริงไปยัง sack15sarawut@gmail.com ผ่าน FormSubmit.co (AJAX)
+      // ส่งข้อมูลจริงไปยัง sack15sarawut@gmail.com ผ่าน Web3Forms API
       const submitBtn = contactForm.querySelector('button[type="submit"]');
       const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
 
@@ -251,16 +251,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
       try {
         const formData = new FormData();
+        formData.append('access_key', '4a50d50d-f502-481b-9ec2-10c564cd7f6c');
+        formData.append('from_name', 'Sarawut Portfolio');
         formData.append('name', name);
         formData.append('email', email);
-        formData.append('_replyto', email);
-        formData.append('_subject', `[Portfolio Contact] ${subject}`);
-        formData.append('subject', subject);
+        formData.append('replyto', email);
+        formData.append('subject', `[Portfolio Contact] ${subject}`);
         formData.append('message', message);
-        formData.append('_template', 'table');
-        formData.append('_captcha', 'false');
 
-        const response = await fetch('https://formsubmit.co/ajax/sack15sarawut@gmail.com', {
+        const response = await fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: {
             'Accept': 'application/json'
@@ -272,7 +271,7 @@ document.addEventListener('DOMContentLoaded', () => {
         clearTimeout(timeoutId);
         const data = await response.json().catch(() => ({}));
 
-        if (!response.ok || data.success === 'false' || data.success === false) {
+        if (!response.ok || !data.success) {
           throw new Error(data.message || 'ไม่สามารถส่งข้อความได้ในขณะนี้');
         }
 
