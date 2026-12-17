@@ -246,24 +246,30 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackEl.className = 'rounded-xl p-4 text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200 block';
       }
 
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 15000);
+
       try {
+        const formData = new FormData();
+        formData.append('name', name);
+        formData.append('email', email);
+        formData.append('_replyto', email);
+        formData.append('_subject', `[Portfolio Contact] ${subject}`);
+        formData.append('subject', subject);
+        formData.append('message', message);
+        formData.append('_template', 'table');
+        formData.append('_captcha', 'false');
+
         const response = await fetch('https://formsubmit.co/ajax/sack15sarawut@gmail.com', {
           method: 'POST',
           headers: {
-            'Content-Type': 'application/json',
             'Accept': 'application/json'
           },
-          body: JSON.stringify({
-            name,
-            email,
-            _replyto: email,
-            _subject: `[Portfolio Contact] ${subject}`,
-            subject,
-            message,
-            _template: 'table'
-          })
+          body: formData,
+          signal: controller.signal
         });
 
+        clearTimeout(timeoutId);
         const data = await response.json().catch(() => ({}));
 
         if (!response.ok || data.success === 'false' || data.success === false) {
@@ -279,8 +285,14 @@ document.addEventListener('DOMContentLoaded', () => {
 
         contactForm.reset();
       } catch (err) {
+        clearTimeout(timeoutId);
+        const isTimeout = err && err.name === 'AbortError';
+        const reason = isTimeout
+          ? 'เซิร์ฟเวอร์ตอบกลับช้ากว่าปกติ (หมดเวลาเชื่อมต่อ 15 วินาที)'
+          : (err && err.message ? err.message : 'เกิดข้อผิดพลาดในการส่งผ่านฟอร์ม');
+
         if (feedbackEl) {
-          feedbackEl.innerHTML = `เกิดข้อผิดพลาดในการส่งผ่านฟอร์ม กรุณาส่งอีเมลโดยตรงมาที่ <a href="mailto:sack15sarawut@gmail.com" class="underline font-semibold">sack15sarawut@gmail.com</a> แทนได้เลยครับ`;
+          feedbackEl.innerHTML = `${reason} กรุณาลองใหม่อีกครั้ง หรือส่งอีเมลโดยตรงมาที่ <a href="mailto:sack15sarawut@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`จาก: ${name} (${email})\n\n${message}`)}" class="underline font-semibold">sack15sarawut@gmail.com</a> ได้เลยครับ`;
           feedbackEl.className = 'rounded-xl p-4 text-sm font-medium bg-red-50 text-red-700 border border-red-200 block';
         }
       } finally {
