@@ -177,7 +177,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
 
-    contactForm.addEventListener('submit', (e) => {
+    contactForm.addEventListener('submit', async (e) => {
       e.preventDefault();
 
       // รีเซ็ตสถานะ error เดิม
@@ -214,8 +214,6 @@ document.addEventListener('DOMContentLoaded', () => {
           feedbackEl.textContent = errorText;
           feedbackEl.className = 'rounded-xl p-4 text-sm font-medium bg-red-50 text-red-700 border border-red-200 block';
         }
-        alert(errorText);
-        // โฟกัสช่องแรกที่ยังไม่ได้กรอก
         const firstEmpty = fields.find(f => !f.value.trim());
         if (firstEmpty) firstEmpty.focus();
         return;
@@ -229,22 +227,69 @@ document.addEventListener('DOMContentLoaded', () => {
           feedbackEl.textContent = emailError;
           feedbackEl.className = 'rounded-xl p-4 text-sm font-medium bg-red-50 text-red-700 border border-red-200 block';
         }
-        alert(emailError);
         emailInput.focus();
         return;
       }
 
-      // เมื่อกรอกข้อมูลครบถ้วนและถูกต้อง -> แสดงผล Alert ว่าส่งข้อความเสร็จสิ้น
-      alert('ส่งข้อความเสร็จสิ้น');
+      // ส่งข้อมูลจริงไปยัง sack15sarawut@gmail.com ผ่าน FormSubmit.co (AJAX)
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
 
-      if (feedbackEl) {
-        const safeName = name.replace(/</g, '&lt;').replace(/>/g, '&gt;');
-        const safeEmail = email.replace(/</g, '&lt;').replace(/>/g, '&gt;');
-        feedbackEl.innerHTML = `ส่งข้อความเสร็จสิ้น! ขอบคุณครับคุณ <strong>${safeName}</strong> ผมจะติดต่อกลับไปที่ <strong>${safeEmail}</strong> โดยเร็วที่สุดครับ`;
-        feedbackEl.className = 'rounded-xl p-4 text-sm font-medium bg-navy-50 text-navy-800 border border-navy-100 block';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-70', 'cursor-not-allowed');
+        submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin text-xs"></i><span>กำลังส่งข้อความ...</span>';
       }
 
-      contactForm.reset();
+      if (feedbackEl) {
+        feedbackEl.textContent = 'กำลังส่งข้อความไปยัง sack15sarawut@gmail.com ...';
+        feedbackEl.className = 'rounded-xl p-4 text-sm font-medium bg-slate-100 text-slate-700 border border-slate-200 block';
+      }
+
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/sack15sarawut@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            name,
+            email,
+            _replyto: email,
+            _subject: `[Portfolio Contact] ${subject}`,
+            subject,
+            message,
+            _template: 'table'
+          })
+        });
+
+        const data = await response.json().catch(() => ({}));
+
+        if (!response.ok || data.success === 'false' || data.success === false) {
+          throw new Error(data.message || 'ไม่สามารถส่งข้อความได้ในขณะนี้');
+        }
+
+        if (feedbackEl) {
+          const safeName = name.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          const safeEmail = email.replace(/</g, '&lt;').replace(/>/g, '&gt;');
+          feedbackEl.innerHTML = `<i class="fa-solid fa-circle-check mr-1.5 text-emerald-600"></i>ส่งข้อความเรียบร้อยแล้วครับ! ขอบคุณคุณ <strong>${safeName}</strong> ข้อความถูกส่งไปยังอีเมลของผมแล้ว และจะรีบติดต่อกลับไปที่ <strong>${safeEmail}</strong> โดยเร็วที่สุดครับ`;
+          feedbackEl.className = 'rounded-xl p-4 text-sm font-medium bg-emerald-50 text-emerald-800 border border-emerald-200 block';
+        }
+
+        contactForm.reset();
+      } catch (err) {
+        if (feedbackEl) {
+          feedbackEl.innerHTML = `เกิดข้อผิดพลาดในการส่งผ่านฟอร์ม กรุณาส่งอีเมลโดยตรงมาที่ <a href="mailto:sack15sarawut@gmail.com" class="underline font-semibold">sack15sarawut@gmail.com</a> แทนได้เลยครับ`;
+          feedbackEl.className = 'rounded-xl p-4 text-sm font-medium bg-red-50 text-red-700 border border-red-200 block';
+        }
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+          submitBtn.innerHTML = originalBtnHtml;
+        }
+      }
     });
   }
 });
